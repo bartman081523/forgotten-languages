@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bartman081523.github.io/forgotten-languages/sitemap.xml

@@ -1,0 +1,6 @@
+# Ignorieren der großen lokalen Rohdaten-Spiegelung und temporären Archive-Staging-Dateien
+# (Vollständiger 4,6-GB-Rohspiegel + Medien liegen vollständig im Internet Archive:
+#  https://archive.org/details/forgotten-languages-archive-2026-12 )
+sources/forgotten-languages/site/
+_ia_staging/
+.agents/
